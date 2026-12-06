@@ -82,7 +82,20 @@ git add 呱哥线路.json && git commit -m "线路重排" && git push
 
 ## GitHub Actions
 
-`.github/workflows/check-lines.yml`：
+工作流本体在 `scripts/check-lines.workflow.yml`（没有直接放进 `.github/workflows/`，原因见下）。
+**启用方法（30 秒）**：
+
+1. 打开 https://github.com/zzz333444/guage-line/new/main?filename=.github/workflows/check-lines.yml
+2. 把 `scripts/check-lines.workflow.yml` 的内容整段粘进去（去掉开头的 ⚠️ 注释也行），提交。
+
+之后在 Actions 页面就能看到「测活重排（check-lines）」。
+
+> 为什么没直接推：GitHub App 缺 `workflows` 权限，推送 `.github/workflows/**` 会被拒绝
+> （`refusing to allow a GitHub App to create or update workflow ... without workflows permission`）。
+> 要么按上面手动放一次，要么到 https://github.com/settings/installations 给 App 勾上
+> Repository permissions → Workflows: Read and write。
+
+跑起来之后：
 
 - **定时**：每周一 03:00（北京时间）自动测活，把 `health/` 报告提交回来，不碰配置；
 - **手动**：Actions → 测活重排 → Run workflow，可以勾选 `apply` 生成 `dist/` 线路文件并一起提交，

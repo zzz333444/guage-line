@@ -1,0 +1,138 @@
+# ⚠️ 这个文件要放到 .github/workflows/check-lines.yml 才会生效。
+# GitHub App（Pickle）没有 workflows 权限，推不了 .github/workflows/ 下的文件，
+# 所以先放在 scripts/ 里备份：在网页上新建 .github/workflows/check-lines.yml，把这个文件的
+# 内容整段粘过去提交即可（或者给 App 开 Workflows 权限后让助手直接推）。
+name: 测活重排（check-lines）
+
+# 定时：每周一 03:00（北京时间）自动测活，把 health/ 报告提交回来（默认不动线路配置）。
+# 手动：Actions → 测活重排 → Run workflow，可勾选 apply 生成 dist/ 线路文件并一起提交。
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "生成 dist/ 线路文件（重排 + 刷新延迟标记）"
+        type: boolean
+        default: true
+      annotate:
+        description: "名字里的延迟标记"
+        type: choice
+        options: [existing, all, none]
+        default: existing
+      sort:
+        description: "排序方式"
+        type: choice
+        options: [group, global, none]
+        default: group
+      drop:
+        description: "失效站点怎么处理"
+        type: choice
+        options: [keep, gone, unreachable]
+        default: keep
+      files:
+        description: "只处理这些文件（空格分隔，留空 = 全部）"
+        default: ""
+      timeout:
+        description: "单次请求超时（秒）"
+        default: "10"
+  schedule:
+    # GitHub 的 cron 用 UTC：0 19 * * 0 = 每周一 03:00 北京时间
+    - cron: "0 19 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-lines
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # 定时任务要不要也生成并提交 dist/：改成 "true" 即可（详见 scripts/README.md）
+      APPLY_ON_SCHEDULE: "false"
+      INPUT_APPLY: ${{ inputs.apply }}
+      INPUT_ANNOTATE: ${{ inputs.annotate }}
+      INPUT_SORT: ${{ inputs.sort }}
+      INPUT_DROP: ${{ inputs.drop }}
+      INPUT_FILES: ${{ inputs.files }}
+      INPUT_TIMEOUT: ${{ inputs.timeout }}
+    steps:
+      - name: 检出
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 测活 + 重排
+        shell: bash
+        run: |
+          set -euo pipefail
+          APPLY="${INPUT_APPLY:-${APPLY_ON_SCHEDULE}}"
+          ANNOTATE="${INPUT_ANNOTATE:-existing}"
+          SORT="${INPUT_SORT:-group}"
+          DROP="${INPUT_DROP:-keep}"
+          TIMEOUT="${INPUT_TIMEOUT:-10}"
+
+          args=(--timeout "$TIMEOUT" --annotate "$ANNOTATE" --sort "$SORT")
+          if [ "$APPLY" = "true" ]; then
+            args+=(--apply)
+          fi
+          if [ "$DROP" = "gone" ]; then
+            args+=(--drop-gone)
+          elif [ "$DROP" = "unreachable" ]; then
+            args+=(--drop-unreachable)
+          fi
+          if [ -n "${INPUT_FILES:-}" ]; then
+            read -r -a picked <<< "$INPUT_FILES"
+            args+=(--files "${picked[@]}")
+          fi
+
+          echo "运行：python3 scripts/check_lines.py ${args[*]}"
+          python3 scripts/check_lines.py "${args[@]}"
+
+      - name: 汇总到任务页面
+        if: always()
+        shell: bash
+        run: |
+          if [ -f health/report.md ]; then
+            cat health/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: 守住根目录配置（不允许被改写）
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain -- . ':(exclude)dist' ':(exclude)health')" ]; then
+            echo "::error::根目录的线路配置被改动了，这不是预期的行为，已中止"
+            git status --porcelain -- . ':(exclude)dist' ':(exclude)health'
+            exit 1
+          fi
+          echo "根目录配置未改动 ✓"
+
+      - name: 上传报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: line-health-${{ github.run_number }}
+          path: |
+            health/
+            dist/
+          retention-days: 30
+
+      - name: 提交测活结果
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(ci): 测活重排 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push
