@@ -1,50 +1,10 @@
 {
   "sites": [
     {
-      "key": "乐播资源",
-      "name": "乐播资源",
+      "key": "jkun资源",
+      "name": "jkun资源",
       "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "鲨鱼资源网",
-      "name": "鲨鱼资源网",
-      "type": 1,
-      "api": "https://shayuzy5.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "森林资源",
-      "name": "森林资源",
-      "type": 1,
-      "api": "https://senlinzy2.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "番号资源",
-      "name": "番号资源",
-      "type": 1,
-      "api": "https://fhapi9.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "辣椒资源",
-      "name": "辣椒资源",
-      "type": 1,
-      "api": "http://lajiaozy2.com/api.php/provide/vod/",
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -61,90 +21,10 @@
       "ext": ""
     },
     {
-      "key": "老色P资源",
-      "name": "老色P资源",
+      "key": "免费资源站",
+      "name": "免费资源站",
       "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "奥斯卡资源",
-      "name": "奥斯卡资源",
-      "type": 1,
-      "api": "https://aosikazy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "奶香香资源",
-      "name": "奶香香资源",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "大奶子资源",
-      "name": "大奶子资源",
-      "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "jkun资源",
-      "name": "jkun资源",
-      "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "杏吧资源",
-      "name": "杏吧资源",
-      "type": 1,
-      "api": "https://sex8zy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "番茄资源",
-      "name": "番茄资源",
-      "type": 1,
-      "api": "https://fqzy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "红楼资源",
-      "name": "红楼资源",
-      "type": 1,
-      "api": "https://hlzy.my/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": ""
-    },
-    {
-      "key": "极品资源",
-      "name": "极品资源",
-      "type": 1,
-      "api": "https://jipinvip1.com/api.php/provide/vod/",
+      "api": "https://yuanlib.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -161,10 +41,30 @@
       "ext": ""
     },
     {
-      "key": "精品x资源",
-      "name": "精品x资源",
+      "key": "老色P资源",
+      "name": "老色P资源",
       "type": 1,
-      "api": "https://jingpinx.com/api.php/provide/vod/",
+      "api": "https://apilsbzy1.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "火速资源",
+      "name": "火速资源",
+      "type": 1,
+      "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "红楼资源",
+      "name": "红楼资源",
+      "type": 1,
+      "api": "https://hlzy.my/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -181,20 +81,40 @@
       "ext": ""
     },
     {
-      "key": "免费资源站",
-      "name": "免费资源站",
+      "key": "杏吧资源",
+      "name": "杏吧资源",
       "type": 1,
-      "api": "https://yuanlib.com/api.php/provide/vod/",
+      "api": "https://sex8zy1.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": ""
     },
     {
-      "key": "星夜资源站",
-      "name": "星夜资源站",
+      "key": "森林资源",
+      "name": "森林资源",
       "type": 1,
-      "api": "https://xyezy.com/api.php/provide/vod/",
+      "api": "https://senlinzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "辣椒资源",
+      "name": "辣椒资源",
+      "type": 1,
+      "api": "http://lajiaozy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "极品资源",
+      "name": "极品资源",
+      "type": 1,
+      "api": "https://jipinvip1.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -211,6 +131,46 @@
       "ext": ""
     },
     {
+      "key": "大奶子资源",
+      "name": "大奶子资源",
+      "type": 1,
+      "api": "https://apidanaizi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "奶香香资源",
+      "name": "奶香香资源",
+      "type": 1,
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "乐播资源",
+      "name": "乐播资源",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "番号资源",
+      "name": "番号资源",
+      "type": 1,
+      "api": "https://fhapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
       "key": "精品98",
       "name": "精品98",
       "type": 1,
@@ -221,10 +181,50 @@
       "ext": ""
     },
     {
-      "key": "火速资源",
-      "name": "火速资源",
+      "key": "星夜资源站",
+      "name": "星夜资源站",
       "type": 1,
-      "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+      "api": "https://xyezy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "鲨鱼资源网",
+      "name": "鲨鱼资源网",
+      "type": 1,
+      "api": "https://shayuzy5.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "精品x资源",
+      "name": "精品x资源",
+      "type": 1,
+      "api": "https://jingpinx.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "番茄资源",
+      "name": "番茄资源",
+      "type": 1,
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "奥斯卡资源",
+      "name": "奥斯卡资源",
+      "type": 1,
+      "api": "https://aosikazy1.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
