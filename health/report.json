@@ -1,0 +1,798 @@
+{
+  "generated_at": "2026-12-07T00:53:13+00:00",
+  "host": "runnervm5g69j",
+  "platform": "Linux 7.0.0-1020-azure / Python 3.12.16",
+  "params": {
+    "timeout": 10.0,
+    "retries": 3,
+    "workers": 16,
+    "sort": "group",
+    "annotate": "existing",
+    "drop_gone": false,
+    "drop_unreachable": false,
+    "apply": false
+  },
+  "unique_urls_probed": 623,
+  "recovered_on_verify": 0,
+  "elapsed_s": 95.9,
+  "files": [
+    {
+      "file": "2X-TVBox线路.json",
+      "total": 23,
+      "ok": 23,
+      "blocked": 0,
+      "server": 0,
+      "gone": 0,
+      "timeout": 0,
+      "unreachable": 0,
+      "uncheckable": 0,
+      "median_ms": 452.8,
+      "p90_ms": 978.5,
+      "kept": 23,
+      "dropped": 0,
+      "fastest": [
+        {
+          "name": "黄色仓库",
+          "api": "https://hsckzy001.com/api.php/provide/vod/",
+          "ms": 194
+        },
+        {
+          "name": "玉兔资源",
+          "api": "https://apiyutu.com/api.php/provide/vod/",
+          "ms": 200
+        },
+        {
+          "name": "火速资源",
+          "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+          "ms": 202
+        },
+        {
+          "name": "jkun资源",
+          "api": "https://jkunzyapi.com/api.php/provide/vod/",
+          "ms": 219
+        },
+        {
+          "name": "红楼资源",
+          "api": "https://hlzy.my/api.php/provide/vod/",
+          "ms": 248
+        },
+        {
+          "name": "免费资源站",
+          "api": "https://yuanlib.com/api.php/provide/vod/",
+          "ms": 250
+        },
+        {
+          "name": "老色P资源",
+          "api": "https://apilsbzy1.com/api.php/provide/vod/",
+          "ms": 262
+        },
+        {
+          "name": "豆豆资源",
+          "api": "https://api.douapi.cc/api.php/provide/vod/",
+          "ms": 287
+        },
+        {
+          "name": "大奶子资源",
+          "api": "https://apidanaizi.com/api.php/provide/vod/",
+          "ms": 422
+        },
+        {
+          "name": "森林资源",
+          "api": "https://senlinzy2.com/api.php/provide/vod/",
+          "ms": 428
+        }
+      ],
+      "slowest": [
+        {
+          "name": "乐播资源",
+          "api": "https://lbapi9.com/api.php/provide/vod/",
+          "ms": 1276
+        },
+        {
+          "name": "鲨鱼资源网",
+          "api": "https://shayuzy5.com/api.php/provide/vod/",
+          "ms": 1005
+        },
+        {
+          "name": "番茄资源",
+          "api": "https://fqzy.me/api.php/provide/vod/",
+          "ms": 978
+        },
+        {
+          "name": "精品x资源",
+          "api": "https://jingpinx.com/api.php/provide/vod/",
+          "ms": 864
+        },
+        {
+          "name": "番号资源",
+          "api": "https://fhapi9.com/api.php/provide/vod/",
+          "ms": 792
+        },
+        {
+          "name": "星夜资源站",
+          "api": "https://xyezy.com/api.php/provide/vod/",
+          "ms": 737
+        },
+        {
+          "name": "杏吧资源",
+          "api": "https://sex8zy1.com/api.php/provide/vod/",
+          "ms": 660
+        },
+        {
+          "name": "精品98",
+          "api": "https://jp98.vip/api.php/provide/vod/",
+          "ms": 610
+        },
+        {
+          "name": "奶香香资源",
+          "api": "https://naixxzy.com/api.php/provide/vod/",
+          "ms": 556
+        },
+        {
+          "name": "极品资源",
+          "api": "https://jipinvip1.com/api.php/provide/vod/",
+          "ms": 497
+        }
+      ],
+      "failures": [],
+      "failure_total": 0,
+      "renamed": 0,
+      "indent": 2,
+      "changed": true
+    },
+    {
+      "file": "guage-hamo.json",
+      "total": 434,
+      "ok": 428,
+      "blocked": 1,
+      "server": 3,
+      "gone": 1,
+      "timeout": 0,
+      "unreachable": 1,
+      "uncheckable": 0,
+      "median_ms": 149.2,
+      "p90_ms": 274.3,
+      "kept": 434,
+      "dropped": 0,
+      "fastest": [
+        {
+          "name": "🌇｜哔哩｜直播",
+          "api": "https://chigua.eu.org/py/哔哩直播.py",
+          "ms": 68
+        },
+        {
+          "name": "☁云霄丨栏目丨PY",
+          "api": "https://mpimg.cn/down.php/83d7645e7fa012dba942c467774e7b2b.py",
+          "ms": 92
+        },
+        {
+          "name": "☁云霄丨兄弟丨PY",
+          "api": "https://mpimg.cn/down.php/b1cdcf76574a0cb24d5b937d46458cdf.py",
+          "ms": 93
+        },
+        {
+          "name": "雪落",
+          "api": "https://mpimg.cn/down.php/f729b5a1d215a4cbaa147d67f85a410e.py",
+          "ms": 104
+        },
+        {
+          "name": "🏠短剧┃搜1",
+          "api": "https://mpimg.cn/down.php/7e246e896fa4cf52866921b818d7e8cb.py",
+          "ms": 104
+        },
+        {
+          "name": "☁云霄丨瓜子丨备用",
+          "api": "https://mpimg.cn/down.php/055f3cda37e9db69ab09a0857e7f9db8.py",
+          "ms": 105
+        },
+        {
+          "name": "丧尸",
+          "api": "https://mpimg.cn/down.php/9678aa77539e99560d71475e0dd0fddd.py",
+          "ms": 107
+        },
+        {
+          "name": "💥茶杯狐000💥",
+          "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/茶杯狐.py",
+          "ms": 107
+        },
+        {
+          "name": "☁云霄丨猎手丨PY",
+          "api": "https://mpimg.cn/down.php/60fab5ff33f0b0fd88f099ae3be708bf.py",
+          "ms": 108
+        },
+        {
+          "name": "💥Uaa💥",
+          "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/Uaa1.py",
+          "ms": 108
+        }
+      ],
+      "slowest": [
+        {
+          "name": "💝分享皮皮",
+          "api": "https://wget.la/https://raw.githubusercontent.com/tushen6/Tattoo/refs/heads/main/OK/py/Applzxw.py",
+          "ms": 1417
+        },
+        {
+          "name": "🍎红果丨短剧爽看",
+          "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/红果短剧.py",
+          "ms": 1115
+        },
+        {
+          "name": "🦋 YOUTUBE[PY]",
+          "api": "https://cnb.cool/fish2035/xs/-/git/raw/main/py/ytb1_m8.py",
+          "ms": 1064
+        },
+        {
+          "name": "我的哔哩",
+          "api": "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py",
+          "ms": 980
+        },
+        {
+          "name": "枫叶",
+          "api": "https://pan.szfx.top/down.php/b963d79ea0ea6e386515863d823eab89.py",
+          "ms": 910
+        },
+        {
+          "name": "[887ms|直播] ♨️皮虾｜皮皮",
+          "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
+          "ms": 887
+        },
+        {
+          "name": "[705ms|直播] 聚合剧➋",
+          "api": "http://nn.4688888.xyz/py/短剧聚合.py",
+          "ms": 705
+        },
+        {
+          "name": "[547ms|直播] 七猫｜短剧",
+          "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+          "ms": 547
+        },
+        {
+          "name": "[476ms|直播] ♨️人人｜影视",
+          "api": "https://17264.kstore.space/人人影视.py",
+          "ms": 476
+        },
+        {
+          "name": "[430ms|直播] 👖裤佬丨七星丨短剧",
+          "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
+          "ms": 430
+        }
+      ],
+      "failures": [
+        {
+          "name": "🥇嗷嗚金牌✨",
+          "api": "https://gh.halonice.com/https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/drpy_js/金牌.py",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "[367ms|直播] ️​雷子",
+          "api": "https://pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py",
+          "kind": "gone",
+          "reason": "疑似失效(404/410，重试仍失败)",
+          "detail": ""
+        }
+      ],
+      "failure_total": 2,
+      "renamed": 9,
+      "indent": 1,
+      "changed": true
+    },
+    {
+      "file": "guage-hawk.json",
+      "total": 434,
+      "ok": 428,
+      "blocked": 1,
+      "server": 3,
+      "gone": 1,
+      "timeout": 0,
+      "unreachable": 1,
+      "uncheckable": 0,
+      "median_ms": 149.2,
+      "p90_ms": 274.3,
+      "kept": 434,
+      "dropped": 0,
+      "fastest": [
+        {
+          "name": "🌇｜哔哩｜直播",
+          "api": "https://chigua.eu.org/py/哔哩直播.py",
+          "ms": 68
+        },
+        {
+          "name": "☁云霄丨栏目丨PY",
+          "api": "https://mpimg.cn/down.php/83d7645e7fa012dba942c467774e7b2b.py",
+          "ms": 92
+        },
+        {
+          "name": "☁云霄丨兄弟丨PY",
+          "api": "https://mpimg.cn/down.php/b1cdcf76574a0cb24d5b937d46458cdf.py",
+          "ms": 93
+        },
+        {
+          "name": "雪落",
+          "api": "https://mpimg.cn/down.php/f729b5a1d215a4cbaa147d67f85a410e.py",
+          "ms": 104
+        },
+        {
+          "name": "🏠短剧┃搜1",
+          "api": "https://mpimg.cn/down.php/7e246e896fa4cf52866921b818d7e8cb.py",
+          "ms": 104
+        },
+        {
+          "name": "☁云霄丨瓜子丨备用",
+          "api": "https://mpimg.cn/down.php/055f3cda37e9db69ab09a0857e7f9db8.py",
+          "ms": 105
+        },
+        {
+          "name": "丧尸",
+          "api": "https://mpimg.cn/down.php/9678aa77539e99560d71475e0dd0fddd.py",
+          "ms": 107
+        },
+        {
+          "name": "💥茶杯狐000💥",
+          "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/茶杯狐.py",
+          "ms": 107
+        },
+        {
+          "name": "☁云霄丨猎手丨PY",
+          "api": "https://mpimg.cn/down.php/60fab5ff33f0b0fd88f099ae3be708bf.py",
+          "ms": 108
+        },
+        {
+          "name": "💥Uaa💥",
+          "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/Uaa1.py",
+          "ms": 108
+        }
+      ],
+      "slowest": [
+        {
+          "name": "💝分享皮皮",
+          "api": "https://wget.la/https://raw.githubusercontent.com/tushen6/Tattoo/refs/heads/main/OK/py/Applzxw.py",
+          "ms": 1417
+        },
+        {
+          "name": "🍎红果丨短剧爽看",
+          "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/红果短剧.py",
+          "ms": 1115
+        },
+        {
+          "name": "🦋 YOUTUBE[PY]",
+          "api": "https://cnb.cool/fish2035/xs/-/git/raw/main/py/ytb1_m8.py",
+          "ms": 1064
+        },
+        {
+          "name": "我的哔哩",
+          "api": "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py",
+          "ms": 980
+        },
+        {
+          "name": "枫叶",
+          "api": "https://pan.szfx.top/down.php/b963d79ea0ea6e386515863d823eab89.py",
+          "ms": 910
+        },
+        {
+          "name": "[887ms|直播] ♨️皮虾｜皮皮",
+          "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
+          "ms": 887
+        },
+        {
+          "name": "[705ms|直播] 聚合剧➋",
+          "api": "http://nn.4688888.xyz/py/短剧聚合.py",
+          "ms": 705
+        },
+        {
+          "name": "[547ms|直播] 七猫｜短剧",
+          "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+          "ms": 547
+        },
+        {
+          "name": "[476ms|直播] ♨️人人｜影视",
+          "api": "https://17264.kstore.space/人人影视.py",
+          "ms": 476
+        },
+        {
+          "name": "[430ms|直播] 👖裤佬丨七星丨短剧",
+          "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
+          "ms": 430
+        }
+      ],
+      "failures": [
+        {
+          "name": "🥇嗷嗚金牌✨",
+          "api": "https://gh.halonice.com/https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/drpy_js/金牌.py",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "[367ms|直播] ️​雷子",
+          "api": "https://pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py",
+          "kind": "gone",
+          "reason": "疑似失效(404/410，重试仍失败)",
+          "detail": ""
+        }
+      ],
+      "failure_total": 2,
+      "renamed": 9,
+      "indent": 1,
+      "changed": true
+    },
+    {
+      "file": "呱哥线路-hawk.json",
+      "total": 434,
+      "ok": 428,
+      "blocked": 1,
+      "server": 3,
+      "gone": 1,
+      "timeout": 0,
+      "unreachable": 1,
+      "uncheckable": 0,
+      "median_ms": 149.2,
+      "p90_ms": 274.3,
+      "kept": 434,
+      "dropped": 0,
+      "fastest": [
+        {
+          "name": "🌇｜哔哩｜直播",
+          "api": "https://chigua.eu.org/py/哔哩直播.py",
+          "ms": 68
+        },
+        {
+          "name": "☁云霄丨栏目丨PY",
+          "api": "https://mpimg.cn/down.php/83d7645e7fa012dba942c467774e7b2b.py",
+          "ms": 92
+        },
+        {
+          "name": "☁云霄丨兄弟丨PY",
+          "api": "https://mpimg.cn/down.php/b1cdcf76574a0cb24d5b937d46458cdf.py",
+          "ms": 93
+        },
+        {
+          "name": "雪落",
+          "api": "https://mpimg.cn/down.php/f729b5a1d215a4cbaa147d67f85a410e.py",
+          "ms": 104
+        },
+        {
+          "name": "🏠短剧┃搜1",
+          "api": "https://mpimg.cn/down.php/7e246e896fa4cf52866921b818d7e8cb.py",
+          "ms": 104
+        },
+        {
+          "name": "☁云霄丨瓜子丨备用",
+          "api": "https://mpimg.cn/down.php/055f3cda37e9db69ab09a0857e7f9db8.py",
+          "ms": 105
+        },
+        {
+          "name": "丧尸",
+          "api": "https://mpimg.cn/down.php/9678aa77539e99560d71475e0dd0fddd.py",
+          "ms": 107
+        },
+        {
+          "name": "💥茶杯狐000💥",
+          "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/茶杯狐.py",
+          "ms": 107
+        },
+        {
+          "name": "☁云霄丨猎手丨PY",
+          "api": "https://mpimg.cn/down.php/60fab5ff33f0b0fd88f099ae3be708bf.py",
+          "ms": 108
+        },
+        {
+          "name": "💥Uaa💥",
+          "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/Uaa1.py",
+          "ms": 108
+        }
+      ],
+      "slowest": [
+        {
+          "name": "💝分享皮皮",
+          "api": "https://wget.la/https://raw.githubusercontent.com/tushen6/Tattoo/refs/heads/main/OK/py/Applzxw.py",
+          "ms": 1417
+        },
+        {
+          "name": "🍎红果丨短剧爽看",
+          "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/红果短剧.py",
+          "ms": 1115
+        },
+        {
+          "name": "🦋 YOUTUBE[PY]",
+          "api": "https://cnb.cool/fish2035/xs/-/git/raw/main/py/ytb1_m8.py",
+          "ms": 1064
+        },
+        {
+          "name": "我的哔哩",
+          "api": "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py",
+          "ms": 980
+        },
+        {
+          "name": "枫叶",
+          "api": "https://pan.szfx.top/down.php/b963d79ea0ea6e386515863d823eab89.py",
+          "ms": 910
+        },
+        {
+          "name": "[887ms|直播] ♨️皮虾｜皮皮",
+          "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
+          "ms": 887
+        },
+        {
+          "name": "[705ms|直播] 聚合剧➋",
+          "api": "http://nn.4688888.xyz/py/短剧聚合.py",
+          "ms": 705
+        },
+        {
+          "name": "[547ms|直播] 七猫｜短剧",
+          "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+          "ms": 547
+        },
+        {
+          "name": "[476ms|直播] ♨️人人｜影视",
+          "api": "https://17264.kstore.space/人人影视.py",
+          "ms": 476
+        },
+        {
+          "name": "[430ms|直播] 👖裤佬丨七星丨短剧",
+          "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
+          "ms": 430
+        }
+      ],
+      "failures": [
+        {
+          "name": "🥇嗷嗚金牌✨",
+          "api": "https://gh.halonice.com/https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/drpy_js/金牌.py",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "[367ms|直播] ️​雷子",
+          "api": "https://pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py",
+          "kind": "gone",
+          "reason": "疑似失效(404/410，重试仍失败)",
+          "detail": ""
+        }
+      ],
+      "failure_total": 2,
+      "renamed": 9,
+      "indent": 1,
+      "changed": true
+    },
+    {
+      "file": "呱哥线路.json",
+      "total": 720,
+      "ok": 662,
+      "blocked": 1,
+      "server": 3,
+      "gone": 1,
+      "timeout": 4,
+      "unreachable": 13,
+      "uncheckable": 40,
+      "median_ms": 164.3,
+      "p90_ms": 537.0,
+      "kept": 720,
+      "dropped": 0,
+      "fastest": [
+        {
+          "name": "☁云霄丨短剧丨JS",
+          "api": "https://mpimg.cn/down.php/93e0decefe3a2ad8949c5fe389d6cab2.js",
+          "ms": 41
+        },
+        {
+          "name": "永乐",
+          "api": "https://mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js",
+          "ms": 54
+        },
+        {
+          "name": "💕jkun(直连)",
+          "api": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
+          "ms": 63
+        },
+        {
+          "name": "🌇｜哔哩｜直播",
+          "api": "https://chigua.eu.org/py/哔哩直播.py",
+          "ms": 68
+        },
+        {
+          "name": "[71ms|直播] 👖裤佬丨Emby丨JS",
+          "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
+          "ms": 71
+        },
+        {
+          "name": "♥155(直连)",
+          "api": "https://155api.com/api.php/provide/vod/?ac=list",
+          "ms": 75
+        },
+        {
+          "name": "影视 • 尤酷[直连]",
+          "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+          "ms": 89
+        },
+        {
+          "name": "💥月光影视💥",
+          "api": "http://192.129.140.23:5757/cat/月光影视.js?pwd=dzyyds",
+          "ms": 91
+        },
+        {
+          "name": "☁云霄丨栏目丨PY",
+          "api": "https://mpimg.cn/down.php/83d7645e7fa012dba942c467774e7b2b.py",
+          "ms": 92
+        },
+        {
+          "name": "☁云霄丨兄弟丨PY",
+          "api": "https://mpimg.cn/down.php/b1cdcf76574a0cb24d5b937d46458cdf.py",
+          "ms": 93
+        }
+      ],
+      "slowest": [
+        {
+          "name": "🚀奶香",
+          "api": "https://naixxzy.com/api.php/provide/vod/at/json",
+          "ms": 10362
+        },
+        {
+          "name": "62-秒播",
+          "api": "https://api.zeqaht.com/api.php/provide/vod/",
+          "ms": 1707
+        },
+        {
+          "name": "👭人人2👭",
+          "api": "http://jiduo.3116598.xyz/PHP/rrsp.php",
+          "ms": 1563
+        },
+        {
+          "name": "如意云",
+          "api": "https://cj.rycjapi.com/api.php/provide/vod/from/ruyi/at/xml/",
+          "ms": 1473
+        },
+        {
+          "name": "如意｜采集",
+          "api": "https://cj.rycjapi.com/api.php/provide/vod/at/json/",
+          "ms": 1451
+        },
+        {
+          "name": "[1429ms|5] 非凡影视",
+          "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+          "ms": 1429
+        },
+        {
+          "name": "💝分享皮皮",
+          "api": "https://wget.la/https://raw.githubusercontent.com/tushen6/Tattoo/refs/heads/main/OK/py/Applzxw.py",
+          "ms": 1417
+        },
+        {
+          "name": "[1360ms|zy] 🍊小鸡",
+          "api": "https://api.xjzyapi.com/provide/vod",
+          "ms": 1360
+        },
+        {
+          "name": "👭苹果视频👭",
+          "api": "https://zhangqun19.serv00.net/pingguo.php",
+          "ms": 1345
+        },
+        {
+          "name": "🌼量子┃影视🌼",
+          "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+          "ms": 1298
+        }
+      ],
+      "failures": [
+        {
+          "name": "[590ms|5] 豆瓣影视",
+          "api": "https://caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/xml/",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -5] No address associated with hostname"
+        },
+        {
+          "name": "[322ms|我的] 豆瓣采集2",
+          "api": "https://caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/json/",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -5] No address associated with hostname"
+        },
+        {
+          "name": "🎫官采┃[采集]",
+          "api": "https://cj.jusj.top/api.php/provide/vod/?ac=list",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "💻电视直播",
+          "api": "https://gh.halonice.com/https://github.com/c120487/00/raw/main/api/直播转点播.js",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "儿童┃启蒙",
+          "api": "https://ghp.ci/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "🥇嗷嗚金牌✨",
+          "api": "https://gh.halonice.com/https://github.com/franksun1211/TXT/raw/main/TVbox/VS194-SU147/drpy_js/金牌.py",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "嗷呜剧(坏了)",
+          "api": "https://newtv.ggff.net/jubaba?token=fhJadO1R",
+          "kind": "dns",
+          "reason": "DNS 失败",
+          "detail": "[Errno -2] Name or service not known"
+        },
+        {
+          "name": "[367ms|直播] ️​雷子",
+          "api": "https://pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py",
+          "kind": "gone",
+          "reason": "疑似失效(404/410，重试仍失败)",
+          "detail": ""
+        },
+        {
+          "name": "👭玩偶聚合👭",
+          "api": "http://101.42.104.195:7123/api/tvbox/source/2050160339265261568?token=OLFNw46CpJpG9fP2Y2zBW0tvbcLJ9Si2",
+          "kind": "refused",
+          "reason": "拒绝连接",
+          "detail": "[Errno 111] Connection refused"
+        },
+        {
+          "name": "日出|自定",
+          "api": "http://64.90.4.187:25252/仅供测试/lib/drpy2.min.js",
+          "kind": "timeout",
+          "reason": "超时",
+          "detail": ">10.0s 无响应"
+        },
+        {
+          "name": "落日|自定",
+          "api": "http://64.90.4.187:25252/仅供测试/lib/drpy2.min.js",
+          "kind": "timeout",
+          "reason": "超时",
+          "detail": ">10.0s 无响应"
+        },
+        {
+          "name": "晚霞|自定",
+          "api": "http://64.90.4.187:25252/仅供测试/lib/drpy2.min.js",
+          "kind": "timeout",
+          "reason": "超时",
+          "detail": ">10.0s 无响应"
+        },
+        {
+          "name": "朝阳|自定",
+          "api": "http://64.90.4.187:25252/仅供测试/lib/drpy2.min.js",
+          "kind": "timeout",
+          "reason": "超时",
+          "detail": ">10.0s 无响应"
+        },
+        {
+          "name": "Clun📚在线·茅台 | 采集",
+          "api": "https://mtzy.me/api.php/provide/vod/",
+          "kind": "tls",
+          "reason": "TLS 证书错误",
+          "detail": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
+        }
+      ],
+      "failure_total": 14,
+      "renamed": 33,
+      "indent": 1,
+      "changed": true
+    }
+  ],
+  "totals": {
+    "total": 2045,
+    "ok": 1969,
+    "blocked": 4,
+    "server": 12,
+    "gone": 4,
+    "timeout": 4,
+    "unreachable": 16,
+    "uncheckable": 40,
+    "kept": 2045,
+    "dropped": 0,
+    "renamed": 60,
+    "failure_total": 20
+  }
+}
